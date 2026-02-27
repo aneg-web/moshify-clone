@@ -633,7 +633,8 @@ a {
 }
 
 .block__header {
-  text-align: 0;
+  text-align: center;
+  margin-bottom: 4rem;
 }
 
 .block__heading {
