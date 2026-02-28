@@ -680,9 +680,11 @@ a {
 
 .nav__list {
   margin: 0;
-  max-height: 100%;
-  opacity: 1;
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
   width: 100%;
+  transition: all 0.3s ease;
 }
 
 .nav__item {
@@ -711,6 +713,11 @@ a {
   opacity: 1;
 }
 
+.nav.collapsible--expanded .nav__list {
+  max-height: 100vh;
+  opacity: 1;
+}
+
 .nav__brand {
   transform: translateY(5px);
 }
@@ -722,7 +729,10 @@ a {
 
   .nav__list {
     display: flex;
-    font-size: 1.6rem;
+    flex-direction: row;
+    max-height: none;
+    opacity: 1;
+    overflow: visible;
     width: auto;
   }
 
