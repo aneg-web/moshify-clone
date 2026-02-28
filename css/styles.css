@@ -885,6 +885,14 @@ a {
   opacity: 0.3;
 }
 
+.footer__section {
+  text-align: left;
+}
+
+.footer__section .list {
+  text-align: left;
+}
+
 @media screen and (min-width: 768px) {
   .footer {
     font-size: 1.5rem;
